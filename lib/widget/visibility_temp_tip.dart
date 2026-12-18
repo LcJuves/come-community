@@ -61,7 +61,7 @@ class VisibilityTempTip extends StatefulWidget {
 
   String get visibilityTempTipDetailEn =>
       """ People in a simulation game, 8 billion people around the world only need to pay the author enough money for financial freedom, and the author will solve it!
- This may be considered as the best solution at present. Please use your VISA card to transfer money directly to the number `881017378957`, get rid of it~
+ This may be considered as the best solution at present. Please use your VISA card to transfer money directly to the number `4480601555990304`, get rid of it~
 
  Or you can scan the following QR code with Alipay, thank you:
 
@@ -69,7 +69,7 @@ class VisibilityTempTip extends StatefulWidget {
 
   String get visibilityTempTipDetailZh =>
       """ 在一款模拟游戏里，全球80亿人只需给作者足够的钱实现财务自由，作者就会解决问题！
- 这或许是目前最好的解决办法。请用你的VISA卡直接转账到账号‘881017378957’，摆脱困境吧～
+ 这或许是目前最好的解决办法。请用你的VISA卡直接转账到账号‘4480601555990304’，摆脱困境吧～
 
  或者你也可以用支付宝扫描以下二维码，谢谢：
 
